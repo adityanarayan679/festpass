@@ -5,7 +5,7 @@ An event ticketing and QR check-in web application built without a payment gatew
 
 ## Live Demo
 
-- **Application:** [https://your-username.github.io/festpass](https://your-username.github.io/festpass) *(Replace with your actual GitHub Pages URL)*
+- **Application:** [https://adityanarayan679.github.io/festpass/](https://adityanarayan679.github.io/festpass) *(Replace with your actual GitHub Pages URL)*
 - **Demo Admin Credentials:** `admin@demo.test` / `demo` *(Runs entirely in your browser via `localStorage`; see [Demo mode](#demo-mode))*
 
 ---
