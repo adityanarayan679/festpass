@@ -2,7 +2,6 @@
 
 An event ticketing and QR check-in web application built without a payment gateway or custom backend server. Attendees browse events, pay via UPI, and receive a pass with a unique QR code. Organisers confirm payments, export attendee lists, and scan passes at the gate—where each pass is strictly single-use.
 
-> **Note:** This is a **portfolio project** demonstrating how a college tech fest or community event can handle ticketing with zero hosting costs. It uses simulated sample data (five events at ₹100 each) and has not been deployed for a live commercial event.
 
 ## Live Demo
 
